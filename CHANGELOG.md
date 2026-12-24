@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.2.0
+
 ### Added
 - Added `/loop <iterations>` arming: the command saves an in-memory iteration count for the current session without starting the agent.
 - Added loop startup from the next idle human message, which becomes iteration 1 and supplies the loop prompt and any attached images.
