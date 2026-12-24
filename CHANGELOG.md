@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+### Added
+- Added `/loop <iterations>` arming: the command saves an in-memory iteration count for the current session without starting the agent.
+- Added loop startup from the next idle human message, which becomes iteration 1 and supplies the loop prompt and any attached images.
+- Added an armed status indicator and lifecycle diagnostic events for arming, disarming, and loop startup failures.
+
+### Changed
+- Changed loop resets to checkpoint just before the triggering message enters context and to re-expand skill/template input while repeating attached images.
+- Changed `/loop` with no arguments to cancel an armed idle loop, while still requesting a graceful stop when a loop is active.
+- Changed `/loop <iterations>` while a loop is active to be refused instead of re-arming.
+
+### Removed
+- Removed `/loop-settings`, the persisted `ralph-loop-settings` entry, and `/loop <prompt>` immediate starting.
+
 ## v0.1.3
 
 ### Fixed
